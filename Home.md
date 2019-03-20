@@ -13,8 +13,8 @@ Library for state management, timing widgets, animations, effects (blur, transit
 
 #### StagedObject and StagedWidget for widgets timing
 
-- StagedObject
-- StagedWidget
+- [[StagedObject]]
+- [[StagedWidget]]
 
 #### Widgets for effects
 
