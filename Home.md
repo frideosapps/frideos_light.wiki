@@ -2,9 +2,6 @@ Library for state management, timing widgets, animations, effects (blur, transit
 
 #### Helpers for state management
 
-- AppStateModel
-- AppStateProvider
-
 - [[State management]] example
 
 #### Widgets for streams and futures
