@@ -8,7 +8,7 @@ Library for state management, timing widgets, animations, effects (blur, transit
 
 - [[ValueBuilder]]
 - [[StreamedWidget]]
-- ReceiverWidget
+- [[ReceiverWidget]]
 - [[FuturedWidget]]
 
 #### StagedObject and StagedWidget for widgets timing
