@@ -14,12 +14,12 @@ Library for state management, timing widgets, animations, effects (blur, transit
 - ReceiverWidget
 - FuturedWidget
 
-#### [StagedObject and StagedWidget for widgets timing](#widgets-timing)
+#### StagedObject and StagedWidget for widgets timing
 
 - StagedObject
 - StagedWidget
 
-#### [Widgets for effects](#effects)
+#### Widgets for effects
 
 - LinearTransition
 - CurvedTransition
@@ -31,13 +31,13 @@ Library for state management, timing widgets, animations, effects (blur, transit
 - AnimatedBlurWidget
 - WavesWidget
 
-#### [Misc widgets](#misc)
+#### Misc widgets
 
 - ScrollingText
 - HorizontalSlider
 - VerticalSlider
 
-#### [Examples built with this library](#examples)
+#### Examples built with this library
 
 - Example app
 - Theme changer starter app
