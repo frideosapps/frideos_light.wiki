@@ -10,7 +10,7 @@ Library for state management, timing widgets, animations, effects (blur, transit
 #### Widgets for streams and futures
 
 - [[ValueBuilder]]
-- StreamedWidget
+- [[StreamedWidget]]
 - ReceiverWidget
 - FuturedWidget
 
